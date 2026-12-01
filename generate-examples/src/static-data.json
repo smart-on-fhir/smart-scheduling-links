@@ -1,0 +1,815 @@
+{
+  "devices": [
+    {
+      "resourceType": "Device",
+      "id": "ct-scanner-boston",
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/device-directory", "value": "DEV-CT-001" },
+        { "system": "urn:ietf:rfc:3986", "value": "urn:udi:00844588003125" }
+      ],
+      "status": "active",
+      "deviceName": [
+        { "name": "SMART CT Scanner 3000", "type": "user-friendly-name" },
+        { "name": "Revolution CT", "type": "model-name" }
+      ],
+      "type": {
+        "coding": [
+          { "system": "http://snomed.info/sct", "code": "77477000", "display": "Computed tomography scanner" }
+        ],
+        "text": "CT Scanner"
+      },
+      "manufacturer": "GE Healthcare",
+      "serialNumber": "CT2024-BOS-001",
+      "modelNumber": "Revolution CT 256-slice",
+      "location": { "reference": "Location/10", "display": "SMART Primary Care Boston" }
+    },
+    {
+      "resourceType": "Device",
+      "id": "mri-scanner-worcester",
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/device-directory", "value": "DEV-MRI-001" },
+        { "system": "urn:ietf:rfc:3986", "value": "urn:udi:00844588003126" }
+      ],
+      "status": "active",
+      "deviceName": [
+        { "name": "SMART MRI Suite", "type": "user-friendly-name" },
+        { "name": "MAGNETOM Vida", "type": "model-name" }
+      ],
+      "type": {
+        "coding": [
+          { "system": "http://snomed.info/sct", "code": "113091000", "display": "Magnetic resonance imaging unit" }
+        ],
+        "text": "MRI Scanner"
+      },
+      "manufacturer": "Siemens Healthineers",
+      "serialNumber": "MRI2024-WOR-001",
+      "modelNumber": "MAGNETOM Vida 3T",
+      "location": { "reference": "Location/11", "display": "SMART Primary Care Worcester" }
+    },
+    {
+      "resourceType": "Device",
+      "id": "xray-machine-cambridge",
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/device-directory", "value": "DEV-XRAY-001" },
+        { "system": "urn:ietf:rfc:3986", "value": "urn:udi:00844588003127" }
+      ],
+      "status": "active",
+      "deviceName": [
+        { "name": "SMART Digital X-Ray", "type": "user-friendly-name" },
+        { "name": "DigitalDiagnost C90", "type": "model-name" }
+      ],
+      "type": {
+        "coding": [
+          { "system": "http://snomed.info/sct", "code": "44056008", "display": "Diagnostic x-ray equipment" }
+        ],
+        "text": "X-Ray Machine"
+      },
+      "manufacturer": "Philips Healthcare",
+      "serialNumber": "XRAY2024-CAM-001",
+      "modelNumber": "DigitalDiagnost C90",
+      "location": { "reference": "Location/12", "display": "SMART Primary Care Cambridge" }
+    },
+    {
+      "resourceType": "Device",
+      "id": "ultrasound-brockton",
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/device-directory", "value": "DEV-US-001" },
+        { "system": "urn:ietf:rfc:3986", "value": "urn:udi:00844588003128" }
+      ],
+      "status": "active",
+      "deviceName": [
+        { "name": "SMART Ultrasound Pro", "type": "user-friendly-name" },
+        { "name": "EPIQ Elite", "type": "model-name" }
+      ],
+      "type": {
+        "coding": [
+          { "system": "http://snomed.info/sct", "code": "45172009", "display": "Ultrasound device" }
+        ],
+        "text": "Ultrasound Machine"
+      },
+      "manufacturer": "Philips Healthcare",
+      "serialNumber": "US2024-BRO-001",
+      "modelNumber": "EPIQ Elite",
+      "location": { "reference": "Location/13", "display": "SMART Primary Care Brockton" }
+    },
+    {
+      "resourceType": "Device",
+      "id": "mammography-lynn",
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/device-directory", "value": "DEV-MAM-001" },
+        { "system": "urn:ietf:rfc:3986", "value": "urn:udi:00844588003129" }
+      ],
+      "status": "active",
+      "deviceName": [
+        { "name": "SMART 3D Mammography", "type": "user-friendly-name" },
+        { "name": "Selenia Dimensions", "type": "model-name" }
+      ],
+      "type": {
+        "coding": [
+          { "system": "http://snomed.info/sct", "code": "71651007", "display": "Mammography unit" }
+        ],
+        "text": "Mammography Unit"
+      },
+      "manufacturer": "Hologic",
+      "serialNumber": "MAM2024-LYN-001",
+      "modelNumber": "Selenia Dimensions 3D",
+      "location": { "reference": "Location/14", "display": "SMART Primary Care Lynn" }
+    }
+  ],
+  "practitioners": [
+    {
+      "resourceType": "Practitioner",
+      "id": "daniel-michael-peraza",
+      "identifier": [
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1073635355" }
+      ],
+      "active": true,
+      "name": [{ "family": "Peraza", "given": ["Daniel", "Michael"], "prefix": ["Dr."] }],
+      "gender": "unknown",
+      "qualification": [{
+        "code": { "coding": [{ "system": "http://snomed.info/sct", "code": "309343006", "display": "Physician" }] },
+        "issuer": { "reference": "Organization/state-medical-board" }
+      }]
+    },
+    {
+      "resourceType": "Practitioner",
+      "id": "anjan-k-chaudhury",
+      "identifier": [
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1477500262" }
+      ],
+      "active": true,
+      "name": [{ "family": "Chaudhury", "given": ["Anjan", "K"], "prefix": ["Dr."] }],
+      "gender": "unknown",
+      "qualification": [{
+        "code": { "coding": [{ "system": "http://snomed.info/sct", "code": "309343006", "display": "Physician" }] },
+        "issuer": { "reference": "Organization/state-medical-board" }
+      }]
+    },
+    {
+      "resourceType": "Practitioner",
+      "id": "maria-dalomba",
+      "identifier": [
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1548704828" }
+      ],
+      "active": true,
+      "name": [{ "family": "Dalomba", "given": ["Maria"], "prefix": ["NP"] }],
+      "gender": "unknown",
+      "qualification": [{
+        "code": { "coding": [{ "system": "http://snomed.info/sct", "code": "224571006", "display": "Registered nurse" }] },
+        "issuer": { "reference": "Organization/state-nursing-board" }
+      }]
+    },
+    {
+      "resourceType": "Practitioner",
+      "id": "olivia-lin-alpert",
+      "identifier": [
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1447733894" }
+      ],
+      "active": true,
+      "name": [{ "family": "Alpert", "given": ["Olivia", "Lin"], "prefix": ["PA"] }],
+      "gender": "unknown",
+      "qualification": [{
+        "code": { "coding": [{ "system": "http://snomed.info/sct", "code": "223366009", "display": "Physician assistant" }] },
+        "issuer": { "reference": "Organization/state-medical-board" }
+      }]
+    },
+    {
+      "resourceType": "Practitioner",
+      "id": "jezwah-e-harris",
+      "identifier": [
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1609502657" }
+      ],
+      "active": true,
+      "name": [{ "family": "Harris", "given": ["Jezwah", "E"], "prefix": ["NP"] }],
+      "gender": "unknown",
+      "qualification": [{
+        "code": { "coding": [{ "system": "http://snomed.info/sct", "code": "224571006", "display": "Registered nurse" }] },
+        "issuer": { "reference": "Organization/state-nursing-board" }
+      }]
+    },
+    {
+      "resourceType": "Practitioner",
+      "id": "mohammed-a-jaleel",
+      "identifier": [
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1568425346" }
+      ],
+      "active": true,
+      "name": [{ "family": "Jaleel", "given": ["Mohammed", "A"], "prefix": ["Dr."] }],
+      "gender": "unknown",
+      "qualification": [{
+        "code": { "coding": [{ "system": "http://snomed.info/sct", "code": "309343006", "display": "Physician" }] },
+        "issuer": { "reference": "Organization/state-medical-board" }
+      }]
+    },
+    {
+      "resourceType": "Practitioner",
+      "id": "manjunath-govindaiah",
+      "identifier": [
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1104298918" }
+      ],
+      "active": true,
+      "name": [{ "family": "Govindaiah", "given": ["Manjunath"], "prefix": ["Dr."] }],
+      "gender": "unknown",
+      "qualification": [{
+        "code": { "coding": [{ "system": "http://snomed.info/sct", "code": "309343006", "display": "Physician" }] },
+        "issuer": { "reference": "Organization/state-medical-board" }
+      }]
+    },
+    {
+      "resourceType": "Practitioner",
+      "id": "pamela-m-schwedler",
+      "identifier": [
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1902991797" }
+      ],
+      "active": true,
+      "name": [{ "family": "Schwedler", "given": ["Pamela", "M"], "prefix": ["NP"] }],
+      "gender": "unknown",
+      "qualification": [{
+        "code": { "coding": [{ "system": "http://snomed.info/sct", "code": "224571006", "display": "Registered nurse" }] },
+        "issuer": { "reference": "Organization/state-nursing-board" }
+      }]
+    },
+    {
+      "resourceType": "Practitioner",
+      "id": "inna-wegner",
+      "identifier": [
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1023533213" }
+      ],
+      "active": true,
+      "name": [{ "family": "Wegner", "given": ["Inna"], "prefix": ["PA"] }],
+      "gender": "unknown",
+      "qualification": [{
+        "code": { "coding": [{ "system": "http://snomed.info/sct", "code": "223366009", "display": "Physician assistant" }] },
+        "issuer": { "reference": "Organization/state-medical-board" }
+      }]
+    },
+    {
+      "resourceType": "Practitioner",
+      "id": "laurel-a-bauer",
+      "identifier": [
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1174555155" }
+      ],
+      "active": true,
+      "name": [{ "family": "Bauer", "given": ["Laurel", "A"], "prefix": ["Dr."] }],
+      "gender": "unknown",
+      "qualification": [{
+        "code": { "coding": [{ "system": "http://snomed.info/sct", "code": "309343006", "display": "Physician" }] },
+        "issuer": { "reference": "Organization/state-medical-board" }
+      }]
+    }
+  ],
+  "practitionerRoles": [
+    {
+      "resourceType": "PractitionerRole",
+      "id": "role-001",
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/practitioner-role-directory", "value": "ROLE-001" },
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1073635355" }
+      ],
+      "active": true,
+      "period": { "start": "2020-01-01" },
+      "practitioner": {
+        "reference": "Practitioner/daniel-michael-peraza",
+        "display": "Dr. Daniel Michael Peraza"
+      },
+      "organization": { "reference": "Organization/smart-medicine", "display": "SMART Medicine" },
+      "code": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "158965000", "display": "Medical practitioner" }] }],
+      "specialty": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "394582007", "display": "Dermatology" }] }],
+      "location": [{ "reference": "Location/10", "display": "SMART Primary Care Boston" }],
+      "telecom": [ { "system": "phone", "value": "555-123-4567" } ]
+    },
+    {
+      "resourceType": "PractitionerRole",
+      "id": "role-002",
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/practitioner-role-directory", "value": "ROLE-002" },
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1477500262" }
+      ],
+      "active": true,
+      "period": { "start": "2020-01-01" },
+      "practitioner": {
+        "reference": "Practitioner/anjan-k-chaudhury",
+        "display": "Dr. Anjan K Chaudhury"
+      },
+      "organization": { "reference": "Organization/smart-medicine", "display": "SMART Medicine" },
+      "code": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "158965000", "display": "Medical practitioner" }] }],
+      "specialty": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "394586005", "display": "Gynecology" }] }],
+      "location": [{ "reference": "Location/11", "display": "SMART Primary Care Worcester" }],
+      "telecom": [ { "system": "phone", "value": "555-123-4568" } ]
+    },
+    {
+      "resourceType": "PractitionerRole",
+      "id": "role-003",
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/practitioner-role-directory", "value": "ROLE-003" },
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1548704828" }
+      ],
+      "active": true,
+      "period": { "start": "2020-01-01" },
+      "practitioner": {
+        "reference": "Practitioner/maria-dalomba",
+        "display": "NP Maria Dalomba"
+      },
+      "organization": { "reference": "Organization/smart-medicine", "display": "SMART Medicine" },
+      "code": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "224535009", "display": "Registered nurse" }] }],
+      "specialty": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "419772000", "display": "Family practice" }] }],
+      "location": [{ "reference": "Location/12", "display": "SMART Primary Care Cambridge" }],
+      "telecom": [ { "system": "phone", "value": "555-123-4569" } ]
+    },
+    {
+      "resourceType": "PractitionerRole",
+      "id": "role-004",
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/practitioner-role-directory", "value": "ROLE-004" },
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1447733894" }
+      ],
+      "active": true,
+      "period": { "start": "2020-01-01" },
+      "practitioner": {
+        "reference": "Practitioner/olivia-lin-alpert",
+        "display": "PA Olivia Lin Alpert"
+      },
+      "organization": { "reference": "Organization/smart-medicine", "display": "SMART Medicine" },
+      "code": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "449161006", "display": "Physician assistant" }] }],
+      "specialty": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "408443003", "display": "General medical practice" }] }],
+      "location": [{ "reference": "Location/13", "display": "SMART Primary Care Brockton" }],
+      "telecom": [ { "system": "phone", "value": "555-123-4570" } ]
+    },
+    {
+      "resourceType": "PractitionerRole",
+      "id": "role-005",
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/practitioner-role-directory", "value": "ROLE-005" },
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1609502657" }
+      ],
+      "active": true,
+      "period": { "start": "2020-01-01" },
+      "practitioner": {
+        "reference": "Practitioner/jezwah-e-harris",
+        "display": "NP Jezwah E Harris"
+      },
+      "organization": { "reference": "Organization/smart-medicine", "display": "SMART Medicine" },
+      "code": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "224535009", "display": "Registered nurse" }] }],
+      "specialty": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "408443003", "display": "General medical practice" }] }],
+      "location": [{ "reference": "Location/14", "display": "SMART Primary Care Lynn" }],
+      "telecom": [ { "system": "phone", "value": "555-123-4571" } ]
+    },
+    {
+      "resourceType": "PractitionerRole",
+      "id": "role-006",
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/practitioner-role-directory", "value": "ROLE-006" },
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1568425346" }
+      ],
+      "active": true,
+      "period": { "start": "2020-01-01" },
+      "practitioner": {
+        "reference": "Practitioner/mohammed-a-jaleel",
+        "display": "Dr. Mohammed A Jaleel"
+      },
+      "organization": { "reference": "Organization/smart-medicine", "display": "SMART Medicine" },
+      "code": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "158965000", "display": "Medical practitioner" }] }],
+      "specialty": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "419192003", "display": "Internal medicine" }] }],
+      "location": [{ "reference": "Location/15", "display": "SMART Primary Care Pittsfield" }],
+      "telecom": [ { "system": "phone", "value": "555-123-4572" } ]
+    },
+    {
+      "resourceType": "PractitionerRole",
+      "id": "role-007",
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/practitioner-role-directory", "value": "ROLE-007" },
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1104298918" }
+      ],
+      "active": true,
+      "period": { "start": "2020-01-01" },
+      "practitioner": {
+        "reference": "Practitioner/manjunath-govindaiah",
+        "display": "Dr. Manjunath Govindaiah"
+      },
+      "organization": { "reference": "Organization/smart-medicine", "display": "SMART Medicine" },
+      "code": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "158965000", "display": "Medical practitioner" }] }],
+      "specialty": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "419192003", "display": "Internal medicine" }] }],
+      "location": [{ "reference": "Location/16", "display": "SMART Primary Care Newton" }],
+      "telecom": [ { "system": "phone", "value": "555-123-4573" } ]
+    },
+    {
+      "resourceType": "PractitionerRole",
+      "id": "role-008",
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/practitioner-role-directory", "value": "ROLE-008" },
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1902991797" }
+      ],
+      "active": true,
+      "period": { "start": "2020-01-01" },
+      "practitioner": {
+        "reference": "Practitioner/pamela-m-schwedler",
+        "display": "NP Pamela M Schwedler"
+      },
+      "organization": { "reference": "Organization/smart-medicine", "display": "SMART Medicine" },
+      "code": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "224535009", "display": "Registered nurse" }] }],
+      "specialty": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "408443003", "display": "General medical practice" }] }],
+      "location": [{ "reference": "Location/17", "display": "SMART Primary Care Somerville" }],
+      "telecom": [ { "system": "phone", "value": "555-123-4574" } ]
+    },
+    {
+      "resourceType": "PractitionerRole",
+      "id": "role-009",
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/practitioner-role-directory", "value": "ROLE-009" },
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1023533213" }
+      ],
+      "active": true,
+      "period": { "start": "2020-01-01" },
+      "practitioner": {
+        "reference": "Practitioner/inna-wegner",
+        "display": "PA Inna Wegner"
+      },
+      "organization": { "reference": "Organization/smart-medicine", "display": "SMART Medicine" },
+      "code": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "449161006", "display": "Physician assistant" }] }],
+      "specialty": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "408443003", "display": "General medical practice" }] }],
+      "location": [{ "reference": "Location/18", "display": "SMART Primary Care Medford" }],
+      "telecom": [ { "system": "phone", "value": "555-123-4575" } ]
+    },
+    {
+      "resourceType": "PractitionerRole",
+      "id": "role-010",
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/practitioner-role-directory", "value": "ROLE-010" },
+        { "system": "http://hl7.org/fhir/sid/us-npi", "value": "1174555155" }
+      ],
+      "active": true,
+      "period": { "start": "2020-01-01" },
+      "practitioner": {
+        "reference": "Practitioner/laurel-a-bauer",
+        "display": "Dr. Laurel A Bauer"
+      },
+      "organization": { "reference": "Organization/smart-medicine", "display": "SMART Medicine" },
+      "code": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "158965000", "display": "Medical practitioner" }] }],
+      "specialty": [{ "coding": [{ "system": "http://snomed.info/sct", "code": "394586005", "display": "Gynecology" }] }],
+      "location": [{ "reference": "Location/19", "display": "SMART Primary Care Waltham" }],
+      "telecom": [ { "system": "phone", "value": "555-123-4576" } ]
+    }
+  ],
+  "locationTemplates": [
+    {
+      "resourceType": "Location",
+      "name": "SMART Urgent Care Springfield",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/00" }
+      ],
+      "address": {
+        "line": ["123 Ash St"],
+        "city": "Springfield",
+        "state": "MA",
+        "postalCode": "01101",
+        "district": "Hampden"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-SPR-001" }
+      ]
+    },
+    {
+      "resourceType": "Location",
+      "name": "SMART Urgent Care Lowell",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/01" }
+      ],
+      "address": {
+        "line": ["123 Peach St"],
+        "city": "Lowell",
+        "state": "MA",
+        "postalCode": "01851",
+        "district": "Middlesex"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-LOW-001" }
+      ]
+    },
+    {
+      "resourceType": "Location",
+      "name": "SMART Urgent Care New Bedford",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/02" }
+      ],
+      "address": {
+        "line": ["123 Cyprus St"],
+        "city": "New Bedford",
+        "state": "MA",
+        "postalCode": "02740",
+        "district": "Bristol"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-NEW-001" }
+      ]
+    },
+    {
+      "resourceType": "Location",
+      "name": "SMART Urgent Care Quincy",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/03" }
+      ],
+      "address": {
+        "line": ["123 Cranberry St"],
+        "city": "Quincy",
+        "state": "MA",
+        "postalCode": "02269",
+        "district": "Norfolk"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-QUI-001" }
+      ]
+    },
+    {
+      "resourceType": "Location",
+      "name": "SMART Urgent Care Fall River",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/04" }
+      ],
+      "address": {
+        "line": ["123 South Main St"],
+        "city": "Fall River",
+        "state": "MA",
+        "postalCode": "02721",
+        "district": "Bristol"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-FAL-001" }
+      ]
+    },
+    {
+      "resourceType": "Location",
+      "name": "SMART Urgent Care Lawrence",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/05" }
+      ],
+      "address": {
+        "line": ["123 Essex St"],
+        "city": "Lawrence",
+        "state": "MA",
+        "postalCode": "01840",
+        "district": "Essex"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-LAW-001" }
+      ]
+    },
+    {
+      "resourceType": "Location",
+      "name": "SMART Urgent Care Haverhill",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/06" }
+      ],
+      "address": {
+        "line": ["123 Washington St"],
+        "city": "Haverhill",
+        "state": "MA",
+        "postalCode": "01830",
+        "district": "Essex"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-HAV-001" }
+      ]
+    },
+    {
+      "resourceType": "Location",
+      "name": "SMART Urgent Care Malden",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/07" }
+      ],
+      "address": {
+        "line": ["123 Pleasant St"],
+        "city": "Malden",
+        "state": "MA",
+        "postalCode": "02148",
+        "district": "Middlesex"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-MAL-001" }
+      ]
+    },
+    {
+      "resourceType": "Location",
+      "name": "SMART Urgent Care Taunton",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/08" }
+      ],
+      "address": {
+        "line": ["123 Weir St"],
+        "city": "Taunton",
+        "state": "MA",
+        "postalCode": "02780",
+        "district": "Bristol"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-TAU-001" }
+      ]
+    },
+    {
+      "resourceType": "Location",
+      "name": "SMART Urgent Care Chicopee",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/09" }
+      ],
+      "address": {
+        "line": ["123 Front St"],
+        "city": "Chicopee",
+        "state": "MA",
+        "postalCode": "01013",
+        "district": "Hampden"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-CHI-001" }
+      ]
+    },
+    {
+      "resourceType": "Location",
+      "name": "SMART Primary Care Boston",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/10" }
+      ],
+      "address": {
+        "line": ["123 Summer St"],
+        "city": "Boston",
+        "state": "MA",
+        "postalCode": "02114",
+        "district": "Suffolk"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-BOS-001" }
+      ]
+    },
+    {
+      "resourceType": "Location",
+      "name": "SMART Primary Care Worcester",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/11" }
+      ],
+      "address": {
+        "line": ["123 West St"],
+        "city": "Worcester",
+        "state": "MA",
+        "postalCode": "01602",
+        "district": "Worcester"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-WOR-001" }
+      ]
+    },
+    {
+      "resourceType": "Location",
+      "name": "SMART Primary Care Cambridge",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/12" }
+      ],
+      "address": {
+        "line": ["123 Arrow St"],
+        "city": "Cambridge",
+        "state": "MA",
+        "postalCode": "02139",
+        "district": "Middlesex"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-CAM-001" }
+      ]
+    },
+    {
+      "resourceType": "Location",
+      "name": "SMART Primary Care Brockton",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/13" }
+      ],
+      "address": {
+        "line": ["123 Oak St"],
+        "city": "Brockton",
+        "state": "MA",
+        "postalCode": "02301",
+        "district": "Suffolk"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-BRO-001" }
+      ]
+    },
+    {
+      "resourceType": "Location",
+      "name": "SMART Primary Care Lynn",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/14" }
+      ],
+      "address": {
+        "line": ["123 Cherry St"],
+        "city": "Lynn",
+        "state": "MA",
+        "postalCode": "01901",
+        "district": "Essex"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-LYN-001" }
+      ]
+    },
+    {
+      "resourceType": "Location",
+      "name": "SMART Primary Care Pittsfield",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/15" }
+      ],
+      "address": {
+        "line": ["123 Elm St"],
+        "city": "Pittsfield",
+        "state": "MA",
+        "postalCode": "01201",
+        "district": "Berkshire"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-PIT-001" }
+      ]
+    },
+    {
+      "resourceType": "Location",
+      "name": "SMART Primary Care Newton",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/16" }
+      ],
+      "address": {
+        "line": ["123 Washington St"],
+        "city": "Newton",
+        "state": "MA",
+        "postalCode": "02458",
+        "district": "Middlesex"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-NEW-002" }
+      ]
+    },
+    {
+      "resourceType": "Location",
+      "name": "SMART Primary Care Somerville",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/17" }
+      ],
+      "address": {
+        "line": ["123 Highland Ave"],
+        "city": "Somerville",
+        "state": "MA",
+        "postalCode": "02143",
+        "district": "Middlesex"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-SOM-001" }
+      ]
+    },
+    {
+      "resourceType": "Location",
+      "name": "SMART Primary Care Medford",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/18" }
+      ],
+      "address": {
+        "line": ["123 Main St"],
+        "city": "Medford",
+        "state": "MA",
+        "postalCode": "02155",
+        "district": "Middlesex"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-MED-001" }
+      ]
+    },
+    {
+      "resourceType": "Location",
+      "name": "SMART Primary Care Waltham",
+      "telecom": [
+        { "system": "phone", "value": "000-000-0000" },
+        { "system": "url", "value": "https://smartmedicine.example.com/location/19" }
+      ],
+      "address": {
+        "line": ["123 Moody St"],
+        "city": "Waltham",
+        "state": "MA",
+        "postalCode": "02453",
+        "district": "Middlesex"
+      },
+      "identifier": [
+        { "system": "https://smartmedicine.example.com/facility-directory", "value": "FAC-WAL-001" }
+      ]
+    }
+  ]
+}

@@ -1,18 +1,29 @@
 {
-  "transactionTime": "2021-04-22T14:28:21.582Z",
-  "request": "https://raw.githubusercontent.com/smart-on-fhir/smart-scheduling-links/master/examples/$bulk-publish",
+  "operationDefinition": "http://hl7.org/fhir/uv/bulkdata/OperationDefinition/bulk-publish|1.0.0",
+  "transactionTime": "2026-12-01T12:30:47.237Z",
+  "requiresAccessToken": false,
+  "outputFormat": "application/fhir+ndjson",
+  "request": "https://raw.githubusercontent.com/Culby/smart-scheduling-links/master/examples/$bulk-publish",
   "output": [
     {
       "type": "Location",
-      "url": "https://raw.githubusercontent.com/smart-on-fhir/smart-scheduling-links/master/examples/locations.ndjson"
+      "url": "https://raw.githubusercontent.com/Culby/smart-scheduling-links/master/examples/locations.ndjson"
+    },
+    {
+      "type": "Device",
+      "url": "https://raw.githubusercontent.com/Culby/smart-scheduling-links/master/examples/devices.ndjson"
     },
     {
       "type": "Schedule",
-      "url": "https://raw.githubusercontent.com/smart-on-fhir/smart-scheduling-links/master/examples/schedules.ndjson"
+      "url": "https://raw.githubusercontent.com/Culby/smart-scheduling-links/master/examples/schedules.ndjson"
+    },
+    {
+      "type": "PractitionerRole",
+      "url": "https://raw.githubusercontent.com/Culby/smart-scheduling-links/master/examples/practitionerroles.ndjson"
     },
     {
       "type": "Slot",
-      "url": "https://raw.githubusercontent.com/smart-on-fhir/smart-scheduling-links/master/examples/slots-2021-W09.ndjson",
+      "url": "https://raw.githubusercontent.com/Culby/smart-scheduling-links/master/examples/slots-2027-W04.ndjson",
       "extension": {
         "state": [
           "MA"
@@ -21,7 +32,7 @@
     },
     {
       "type": "Slot",
-      "url": "https://raw.githubusercontent.com/smart-on-fhir/smart-scheduling-links/master/examples/slots-2021-W10.ndjson",
+      "url": "https://raw.githubusercontent.com/Culby/smart-scheduling-links/master/examples/slots-2027-W05.ndjson",
       "extension": {
         "state": [
           "MA"
@@ -30,7 +41,7 @@
     },
     {
       "type": "Slot",
-      "url": "https://raw.githubusercontent.com/smart-on-fhir/smart-scheduling-links/master/examples/slots-2021-W11.ndjson",
+      "url": "https://raw.githubusercontent.com/Culby/smart-scheduling-links/master/examples/slots-2027-W06.ndjson",
       "extension": {
         "state": [
           "MA"
@@ -39,7 +50,7 @@
     },
     {
       "type": "Slot",
-      "url": "https://raw.githubusercontent.com/smart-on-fhir/smart-scheduling-links/master/examples/slots-2021-W12.ndjson",
+      "url": "https://raw.githubusercontent.com/Culby/smart-scheduling-links/master/examples/slots-2027-W07.ndjson",
       "extension": {
         "state": [
           "MA"
@@ -48,7 +59,16 @@
     },
     {
       "type": "Slot",
-      "url": "https://raw.githubusercontent.com/smart-on-fhir/smart-scheduling-links/master/examples/slots-2021-W13.ndjson",
+      "url": "https://raw.githubusercontent.com/Culby/smart-scheduling-links/master/examples/slots-2027-W08.ndjson",
+      "extension": {
+        "state": [
+          "MA"
+        ]
+      }
+    },
+    {
+      "type": "Slot",
+      "url": "https://raw.githubusercontent.com/Culby/smart-scheduling-links/master/examples/slots-2027-W09.ndjson",
       "extension": {
         "state": [
           "MA"
